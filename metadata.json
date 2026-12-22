@@ -1,0 +1,6 @@
+{
+  "name": "Алтын Ажыдаар — Золотой Дракон",
+  "description": "Демонстрациялык баракча: Кыргызстандагы гастролдук цирк шоусу «Алтын Ажыдаар / Золотой Дракон» (Ош шаары). Программа, афиша жана билет брондоо.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
